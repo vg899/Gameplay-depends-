@@ -1,0 +1,6 @@
+{
+  "name": "Bubble Shooter",
+  "description": "Aim and shoot colored bubbles to match and clear them. Features exciting power-ups, retro neon synthwave visual elements, and a persistent Room local high score leaderboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
